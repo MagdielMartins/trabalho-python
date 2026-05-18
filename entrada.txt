@@ -1,0 +1,11 @@
+A empresa de mineração de dados recebeu documentos jurídicos para análise.
+O analista de dados deve ler os arquivos de texto e separar as palavras encontradas.
+
+O objetivo do projeto é criar um glossário ordenado com termos jurídicos.
+Entre os principais termos estão contrato, processo, petição, sentença, recurso, audiência, advogado, juiz, tribunal, jurisprudência e legislação.
+
+A mineração de dados permite identificar padrões, extrair informações, organizar documentos e transformar textos em conhecimento.
+Os documentos analisados podem conter cláusulas, direitos, deveres, provas, partes, autor, réu, decisão, ação judicial e processo civil.
+
+Após a leitura dos arquivos, o programa em Python deve quebrar o conteúdo em palavras, armazenar essas palavras em uma lista, ordenar os termos e gerar um novo arquivo de saída.
+Esse arquivo ordenado poderá ser usado futuramente como base para um dicionário de termos jurídicos.

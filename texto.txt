@@ -1,0 +1,4 @@
+Primeira frase escrita no arquivo.
+Segunda frase escrita no arquivo.
+Terceira frase escrita no arquivo.
+Python permite manipular arquivos de texto.
